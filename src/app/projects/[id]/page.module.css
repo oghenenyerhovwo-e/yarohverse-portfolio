@@ -1,0 +1,62 @@
+.projectDetail {
+  padding: 4rem 0;
+}
+
+.content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 3rem;
+}
+
+.description {
+  font-size: 1.25rem;
+  color: var(--text-light);
+}
+
+.problem {
+  margin-bottom: 4rem;
+  padding: 2rem;
+  background: #f8fafc;
+  border-radius: var(--radius);
+}
+
+.problem h2 {
+  color: var(--primary);
+}
+
+.gallery {
+  margin-bottom: 4rem;
+}
+
+.note {
+  text-align: center;
+  font-style: italic;
+  color: var(--text-light);
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #f1f5f9;
+  border-radius: var(--radius);
+}
+
+.video {
+  margin-bottom: 4rem;
+}
+
+.cta {
+  text-align: center;
+  padding: 4rem;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border-radius: var(--radius);
+}
+
+.cta h2 {
+  margin-bottom: 1rem;
+}
+
+.cta p {
+  color: var(--text-light);
+  margin-bottom: 2rem;
+}

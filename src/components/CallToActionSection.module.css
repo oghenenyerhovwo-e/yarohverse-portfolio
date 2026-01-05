@@ -1,0 +1,156 @@
+.ctaSection {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  color: white;
+}
+
+.ctaContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.ctaText {
+  padding-right: 40px;
+}
+
+.ctaTitle {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.ctaSubtitle {
+  font-size: 1.125rem;
+  color: #cbd5e1;
+  margin-bottom: 40px;
+  line-height: 1.7;
+}
+
+.ctaBenefits {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.benefitItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.benefitIcon {
+  background-color: #22c55e;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.875rem;
+}
+
+.benefitText {
+  font-size: 1.125rem;
+  color: #f8fafc;
+}
+
+.ctaForm {
+  background-color: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: var(--shadow-lg);
+}
+
+.formTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroup label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.formInput, .formTextarea {
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+}
+
+.formInput:focus, .formTextarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.formTextarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.submitButton {
+  width: 100%;
+  padding: 16px;
+  font-size: 1.125rem;
+  margin-top: 10px;
+}
+
+.successMessage {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.successMessage h3 {
+  font-size: 1.75rem;
+  color: var(--primary);
+  margin-bottom: 16px;
+}
+
+.successMessage p {
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+@media (max-width: 992px) {
+  .ctaContent {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .ctaText {
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .ctaBenefits {
+    align-items: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .ctaForm {
+    padding: 30px 20px;
+  }
+}

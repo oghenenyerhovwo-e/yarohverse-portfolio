@@ -1,0 +1,84 @@
+.servicesPage {
+  padding: 4rem 0;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: var(--text-light);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.servicesList {
+  max-width: 800px;
+  margin: 0 auto 4rem;
+}
+
+.service {
+  padding: 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.service:last-child {
+  border-bottom: none;
+}
+
+.service h3 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.process {
+  margin-bottom: 4rem;
+}
+
+.process h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.step {
+  text-align: center;
+  padding: 2rem;
+}
+
+.stepNumber {
+  width: 3rem;
+  height: 3rem;
+  background: var(--primary);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 auto 1.5rem;
+}
+
+.step h4 {
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+
+.cta {
+  text-align: center;
+  padding: 4rem;
+  background: #f8fafc;
+  border-radius: var(--radius);
+}
+
+.cta h2 {
+  margin-bottom: 1rem;
+}

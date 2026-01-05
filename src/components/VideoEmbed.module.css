@@ -1,0 +1,23 @@
+.videoContainer {
+  margin-top: 1rem;
+}
+
+.videoPlaceholder {
+  aspect-ratio: 16/9;
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.placeholderContent {
+  text-align: center;
+}
+
+.playIcon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0.7;
+}
